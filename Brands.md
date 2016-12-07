@@ -47,7 +47,7 @@ For a full list of values that can be updated see the [API docs](https://moltin.
 Moltin.Brands.Update('brandId', {
   name: 'Updated brand name',
   status: 'live'
-}).then((product) => {
+}).then((brand) => {
   // Do something
 });
 ```
