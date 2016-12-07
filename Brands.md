@@ -10,7 +10,7 @@ Moltin.Brands.List().then((brands) => {
 
 ### Get a Brand
 
-Retrieve a single brand by passing the brand ID as the sole argument.
+Retrieve a single brand by passing the brand `id` as the sole argument.
 
 ```js
 Moltin.Brands.Get('brandId').then((brand) => {
