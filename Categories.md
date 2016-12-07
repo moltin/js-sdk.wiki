@@ -10,7 +10,7 @@ Moltin.Categories.List().then((categories) => {
 
 ### Get a Category
 
-Retrieve a single category by passing the category ID as the sole argument.
+Retrieve a single category by passing the category `id` as the sole argument.
 
 ```js
 Moltin.Categories.Get('categoryId').then((category) => {
