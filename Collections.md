@@ -10,7 +10,7 @@ Moltin.Collections.List().then((collections) => {
 
 ### Get a Collection
 
-Retrieve a single collection by passing the collection ID as the sole argument.
+Retrieve a single collection by passing the collection `id` as the sole argument.
 
 ```js
 Moltin.Collections.Get('collectionId').then((collection) => {
