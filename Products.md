@@ -12,7 +12,7 @@ Moltin.Products.List().then((products) => {
 
 ### Get a Product
 
-Retrieve a single product by passing the product ID as the sole argument.
+Retrieve a single product by passing the product `id` as the sole argument.
 
 ```js
 Moltin.Products.Get('productId').then((product) => {
