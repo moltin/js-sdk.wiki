@@ -39,7 +39,7 @@ Moltin.Cart.Insert('productId', 4).then((cart) => {
 
 Remove a single item from a cart by passing the item `id` as the sole argument.
 
-> The required `id` is the identifier for the item in the cart, rather than the product
+> The required `id` is the identifier for the item in the cart, rather than the product.
 
 ```js
 Moltin.Cart.Remove('itemId').then((cart) => {
@@ -51,7 +51,7 @@ Moltin.Cart.Remove('itemId').then((cart) => {
 
 Update the quantity of a cart item by passing the item `id` and desired quantity as the arguments.
 
-> The required `id` is the identifier for the item in the cart, rather than the product
+> The required `id` is the identifier for the item in the cart, rather than the product.
 
 ```js
 Moltin.Cart.Quantity('itemId', 3).then((cart) => {
