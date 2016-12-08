@@ -38,18 +38,14 @@ Moltin.Gateways.Enabled('gatewaySlug', false).then((gateway) => {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Each gateway has their own settings. Use the `Get` method to retrieve the available settings for that gateway.
+Each gateway has their own settings. Use the `Get` method to retrieve the available settings for that gateway. Once you know the available fields for the gateway, you can then update them like below.
 
 ```js
-Moltin.Gateways.Get('gatewaySlug');
-```
-
-Once you know the available fields for the gateway, you can then update them using the method below.
-
-```js
-Moltin.Gateways.Update('gatewaySlug', {
-  key: value
-}).then((gateway) => {
-  // Do something
+Moltin.Gateways.Get('gatewaySlug').then((gateway) => {
+  Moltin.Gateways.Update(gateway.slug, {
+    key: value
+  }).then((gateway) => {
+    // Do something
+  });
 });
 ```
