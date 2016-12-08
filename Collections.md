@@ -39,7 +39,7 @@ Moltin.Collections.Create({
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Change one, or multiple, fields on a single collection record. This can include `name` and `status`.
+Change one, or multiple, fields on a single collection. This can include `name` and `status`.
 
 For a full list of values that can be updated see the [API docs](https://moltin.api-docs.io/v2/collections/update-a-collection).
 
@@ -56,7 +56,7 @@ Moltin.Collections.Update('collectionId', {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Delete a single collection record.
+Delete a single collection.
 
 ```js
 Moltin.Collections.Delete('collectionId').then(() => {
