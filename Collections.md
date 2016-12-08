@@ -22,7 +22,7 @@ Moltin.Collections.Get('collectionId').then((collection) => {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Create a new collection record.
+Create a new collection.
 
 Study the [API docs](https://moltin.api-docs.io/v2/collections/create-a-collection) to learn which fields are required when creating a new collection.
 
