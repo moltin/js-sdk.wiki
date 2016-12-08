@@ -1,5 +1,3 @@
-## Base
-
 ### Get all Products
 
 Retrieve an array of all products.
@@ -24,7 +22,7 @@ Moltin.Products.Get('productId').then((product) => {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Create a new product record.
+Create a new product.
 
 Study the [API docs](https://moltin.api-docs.io/v2/products/create-a-new-product) to learn which fields are required when creating a new product.
 
@@ -50,7 +48,7 @@ Moltin.Products.Create({
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Change one, or multiple, fields on a single product record. This can include `name`, `description` and `status`.
+Change one, or multiple, fields on a single product. This can include `name`, `description` and `status`.
 
 For a full list of values that can be updated see the [API docs](https://moltin.api-docs.io/v2/products/update-a-product).
 
@@ -67,7 +65,7 @@ Moltin.Products.Update('productId', {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Delete a single product record.
+Delete a single product.
 
 ```js
 Moltin.Products.Delete('productId').then(() => {
