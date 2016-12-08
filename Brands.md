@@ -22,7 +22,7 @@ Moltin.Brands.Get('brandId').then((brand) => {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Create a new brand record.
+Create a new brand.
 
 Study the [API docs](https://moltin.api-docs.io/v2/brands/create-a-brand) to learn which fields are required when creating a new brand.
 
