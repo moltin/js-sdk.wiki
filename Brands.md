@@ -39,7 +39,7 @@ Moltin.Brands.Create({
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Change one, or multiple, fields on a single brand record. This can include `name` and `status`.
+Change one, or multiple, fields on a single brand. This can include `name` and `status`.
 
 For a full list of values that can be updated see the [API docs](https://moltin.api-docs.io/v2/brands/update-a-brand).
 
@@ -56,7 +56,7 @@ Moltin.Brands.Update('brandId', {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Delete a single brand record.
+Delete a single brand.
 
 ```js
 Moltin.Brands.Delete('brandId').then(() => {
