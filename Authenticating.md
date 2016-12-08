@@ -1,4 +1,4 @@
-There are two accepted
+There are two types of authentication permitted from the JavaScript SDK.
 
 ```js
 const Moltin = moltin.gateway({
