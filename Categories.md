@@ -22,7 +22,7 @@ Moltin.Categories.Get('categoryId').then((category) => {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Create a new category record.
+Create a new category.
 
 Study the [API docs](https://moltin.api-docs.io/v2/categories/create-a-category) to learn which fields are required when creating a new category.
 
@@ -39,7 +39,7 @@ Moltin.Categories.Create({
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Change one, or multiple, fields on a single category record. This can include `name` and `status`.
+Change one, or multiple, fields on a single category. This can include `name` and `status`.
 
 For a full list of values that can be updated see the [API docs](https://moltin.api-docs.io/v2/categories/update-a-category).
 
@@ -56,7 +56,7 @@ Moltin.Categories.Update('categoryId', {
 
 > This functionality is limited by access token scope. See [Authentication](https://github.com/moltin/js-sdk/wiki/Authentication) for more information.
 
-Delete a single category record.
+Delete a single category.
 
 ```js
 Moltin.Categories.Delete('categoryId').then(() => {
