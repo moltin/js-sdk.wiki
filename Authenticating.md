@@ -2,7 +2,7 @@ There are two types of authentication permitted from the JavaScript SDK.
 
 ```js
 const Moltin = moltin.gateway({
-  publicId: 'XXX'
+  client_id: 'XXX'
 });
 ```
 
