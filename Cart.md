@@ -12,7 +12,7 @@ Moltin.Cart.Get().then((cart) => {
 Retrieve an array of all items in the current cart.
 
 ```js
-Moltin.Cart.Contents().then((cart) => {
+Moltin.Cart.Items().then((cart) => {
   // Do something
 });
 ```
@@ -22,7 +22,7 @@ Moltin.Cart.Contents().then((cart) => {
 Add a single product to a cart by passing the product `id` as the sole argument.
 
 ```js
-Moltin.Cart.Insert('productId').then((cart) => {
+Moltin.Cart.AddProduct('productId').then((cart) => {
   // Do something
 });
 ```
@@ -30,7 +30,7 @@ Moltin.Cart.Insert('productId').then((cart) => {
 Optionally add a quantity argument to add multiple of the same product. If no quantity argument is passed, a value of `1` will be used.
 
 ```js
-Moltin.Cart.Insert('productId', 4).then((cart) => {
+Moltin.Cart.AddProduct('productId', 4).then((cart) => {
   // Do something
 });
 ```
@@ -42,7 +42,7 @@ Remove a single item from a cart by passing the item `id` as the sole argument.
 > The required `id` is the identifier for the item in the cart, rather than the product.
 
 ```js
-Moltin.Cart.Remove('itemId').then((cart) => {
+Moltin.Cart.RemoveItem('itemId').then((cart) => {
   // Do something
 });
 ```
@@ -54,7 +54,7 @@ Update the quantity of a cart item by passing the item `id` and desired quantity
 > The required `id` is the identifier for the item in the cart, rather than the product.
 
 ```js
-Moltin.Cart.Quantity('itemId', 3).then((cart) => {
+Moltin.Cart.UpdateItemQuantity('itemId', 3).then((cart) => {
   // Do something
 });
 ```
@@ -66,7 +66,7 @@ Checkout a cart and create an incomplete order. This does **not** delete the car
 Study the [API docs](https://moltin.api-docs.io/v2/checkout-and-orders/checkout) to learn which fields are required when checking out a cart.
 
 ```js
-Moltin.Cart.Complete({
+Moltin.Cart.Checkout({
   customer: {
     name: 'John Doe',
     email: 'john@doe.co'
