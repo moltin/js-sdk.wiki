@@ -3,7 +3,7 @@
 Retrieve an array of all products.
 
 ```js
-Moltin.Products.List().then((products) => {
+Moltin.Products.All().then((products) => {
   // Do something
 });
 ```
