@@ -36,9 +36,10 @@ Moltin.Products.Create({
   price: [{
     amount: 100,
     currency: 'USD',
-    includex_tax: false
+    includes_tax: false
   }],
-  status: 'live'
+  status: 'live',
+  commodity_type: 'physical'
 }).then((product) => {
   // Do something
 });
