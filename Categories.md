@@ -3,7 +3,7 @@
 Retrieve an array of all categories.
 
 ```js
-Moltin.Categories.List().then((categories) => {
+Moltin.Categories.All().then((categories) => {
   // Do something
 });
 ```
